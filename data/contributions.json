@@ -1,32 +1,28 @@
 {
   "username": "vrbeirer",
-  "generated_at": "2026-12-05T15:35:27Z",
+  "generated_at": "2026-12-06T15:37:42Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 211,
-  "active_days": 36,
-  "avg_per_active_day": 5.9,
+  "total_contributions": 207,
+  "active_days": 37,
+  "avg_per_active_day": 5.6,
   "current_streak": {
-    "length": 4,
-    "start": "2026-12-02",
-    "end": "2026-12-05"
+    "length": 18,
+    "start": "2026-11-19",
+    "end": "2026-12-06"
   },
   "longest_streak": {
-    "length": 12,
+    "length": 18,
     "start": "2026-11-19",
-    "end": "2026-11-30"
+    "end": "2026-12-06"
   },
   "best_day": {
-    "date": "2025-11-30",
-    "count": 24
+    "date": "2026-11-09",
+    "count": 20
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 24
-    },
     {
       "month": "2025-12",
       "total": 0
@@ -73,49 +69,14 @@
     },
     {
       "month": "2026-11",
-      "total": 116
+      "total": 119
     },
     {
       "month": "2026-12",
-      "total": 17
+      "total": 34
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 24,
-      "level": 4
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0,
@@ -1908,13 +1869,13 @@
     },
     {
       "date": "2026-11-30",
-      "count": 3,
-      "level": 1
+      "count": 6,
+      "level": 2
     },
     {
       "date": "2026-12-01",
-      "count": 0,
-      "level": 0
+      "count": 6,
+      "level": 2
     },
     {
       "date": "2026-12-02",
@@ -1923,7 +1884,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 1,
+      "count": 2,
       "level": 1
     },
     {
@@ -1933,7 +1894,12 @@
     },
     {
       "date": "2026-12-05",
-      "count": 9,
+      "count": 13,
+      "level": 3
+    },
+    {
+      "date": "2026-12-06",
+      "count": 6,
       "level": 2
     }
   ]
