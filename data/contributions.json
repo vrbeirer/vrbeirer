@@ -1,22 +1,22 @@
 {
   "username": "vrbeirer",
-  "generated_at": "2026-12-30T14:16:37Z",
+  "generated_at": "2026-12-31T14:28:58Z",
   "range": {
     "start": "2025-12-28",
+    "end": "2026-12-31"
+  },
+  "total_contributions": 295,
+  "active_days": 60,
+  "avg_per_active_day": 4.9,
+  "current_streak": {
+    "length": 42,
+    "start": "2026-11-19",
     "end": "2026-12-30"
   },
-  "total_contributions": 294,
-  "active_days": 59,
-  "avg_per_active_day": 5.0,
-  "current_streak": {
-    "length": 41,
-    "start": "2026-11-19",
-    "end": "2026-12-29"
-  },
   "longest_streak": {
-    "length": 41,
+    "length": 42,
     "start": "2026-11-19",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   },
   "best_day": {
     "date": "2026-11-09",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 123
+      "total": 124
     }
   ],
   "days": [
@@ -1914,6 +1914,11 @@
     },
     {
       "date": "2026-12-30",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-31",
       "count": 0,
       "level": 0
     }
